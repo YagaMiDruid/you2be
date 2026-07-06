@@ -3,6 +3,8 @@ main > .container {
     display: flex;
     flex-direction: column;
     min-height: 100%;
+    max-width: none !important;
+    width: 100% !important;
 }
 
 .not-set {
@@ -264,9 +266,10 @@ html, body {
 .video-main {
     margin-left: 260px;
     padding: 24px 32px;
-    width: 100%;
-    max-width: 1800px;
+    width: calc(100% - 260px);
+    max-width: none;
     transition: margin-left .2s ease;
+    box-sizing: border-box;
 }
 
 .video-main.expanded {
@@ -822,7 +825,7 @@ footer, .footer, #footer {
     }
 }
 
-/* ---- Login placeholder button (zamiast crashującego linku) ---- */
+
 .btn-login {
     background: none;
     cursor: pointer;
